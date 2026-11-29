@@ -76,7 +76,9 @@
     </header>
 
     <main>
-      <div class="border-r-accento md:h-64 lg:h-96 w-full bg-accento">
+      <div
+        class="border-r-accento h-50 md:h-64 lg:h-72 w-full bg-accento overflow-hidden"
+      >
         <img
           src="./assets/recording800.webp"
           srcset="
@@ -84,9 +86,11 @@
             ./assets/recording800.webp   800w,
             ./assets/recording1200.webp 1200w
           "
-          alt=""
+          alt="Foto di un'insegna recording"
           class="h-full w-full object-cover"
+          style="transform: scale(1.25) translateX(-3%)"
         />
+        <!-- Aggiunto style nell img per centrare img che era decentrata nativamente -->
       </div>
 
       <section class="mx-auto max-w-4xl px-6 py-20 text-center">
@@ -106,32 +110,32 @@
         >
           <a
             href="#registrazione"
-            class="rounded-full border border-testo/30 px-4 py-2 text-sm transition hover:bg-testo hover:text-sfondo"
+            class="rounded-full border border-testo/30 px-4 py-2 text-base transition hover:bg-testo hover:text-sfondo"
             >Registrazione</a
           >
           <a
             href="#sala-prove"
-            class="rounded-full border border-testo/30 px-4 py-2 text-sm transition hover:bg-testo hover:text-sfondo"
+            class="rounded-full border border-testo/30 px-4 py-2 text-base transition hover:bg-testo hover:text-sfondo"
             >Sala prove</a
           >
           <a
             href="#mixing"
-            class="rounded-full border border-testo/30 px-4 py-2 text-sm transition hover:bg-testo hover:text-sfondo"
+            class="rounded-full border border-testo/30 px-4 py-2 text-base transition hover:bg-testo hover:text-sfondo"
             >Mixing</a
           >
           <a
             href="#mastering"
-            class="rounded-full border border-testo/30 px-4 py-2 text-sm transition hover:bg-testo hover:text-sfondo"
+            class="rounded-full border border-testo/30 px-4 py-2 text-base transition hover:bg-testo hover:text-sfondo"
             >Mastering</a
           >
           <a
             href="#produzione"
-            class="rounded-full border border-testo/30 px-4 py-2 text-sm transition hover:bg-testo hover:text-sfondo"
+            class="rounded-full border border-testo/30 px-4 py-2 text-base transition hover:bg-testo hover:text-sfondo"
             >Produzione</a
           >
           <a
             href="#pacchetto"
-            class="rounded-full border border-testo/30 px-4 py-2 text-sm transition hover:bg-testo hover:text-sfondo"
+            class="rounded-full border border-testo/30 px-4 py-2 text-base transition hover:bg-testo hover:text-sfondo"
             >Pacchetto completo</a
           >
         </nav>
